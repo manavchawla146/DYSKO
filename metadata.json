@@ -1,0 +1,5 @@
+{
+  "name": "Dysko Jungle",
+  "description": "A playful, jungle-themed learning adventure for children with dyslexia, featuring Dysko the mascot and AI-powered adaptive lessons.",
+  "requestFramePermissions": ["microphone"]
+}
